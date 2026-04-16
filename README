@@ -1,0 +1,37 @@
+# 📝 Notes App
+
+A simple and modern Notes App built using HTML, CSS, and JavaScript.
+
+🚀 Live Demo: https://your-live-link-here.com  
+📂 GitHub Repo: https://github.com/your-username/your-repo-name  
+
+---
+
+## ✨ Features
+- Add notes with title and content
+- Edit and delete notes
+- Real-time search functionality
+- Dark mode support
+- Data saved in browser using localStorage
+
+---
+
+## 🛠 Tech Stack
+- HTML
+- CSS
+- JavaScript (Vanilla)
+
+---
+
+## 📌 Project Purpose
+This project was built as a learning-based frontend project to understand CRUD operations, DOM manipulation, and localStorage in JavaScript while developing real UI components.
+
+---
+
+## 💡 Development Approach
+This project was built using an **AI-assisted learning approach**, where I focused on understanding concepts through implementation, experimenting with code, and improving frontend logic step by step.
+
+---
+
+## 🚀 Outcome
+This project helped me gain practical exposure to JavaScript basics, UI structure, and state handling in frontend applications.
